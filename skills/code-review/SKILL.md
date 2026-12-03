@@ -18,7 +18,7 @@ IRON LAW: Keep the reviewer read-only; only the executing coordinator may route 
 
 This skill owns review methods and findings only. The executing parent owns fixes and any repeat-review loop. When invoked by a subagent, remain read-only and return findings to that parent; never delegate back to the parent workflow or start a fix loop. For a direct request that includes implementation, the executing coordinator follows Request Routing and passes each review round here as a read-only task. This does not expand the reviewer's authority.
 
-Inspect code, diff, context and existing evidence. Do not execute project code or tests in the reviewed checkout if they can mutate it. Use supplied verification evidence, read-only analysis, or explicitly authorized isolated checks without publication credentials; report checks that remain unverified. Review output belongs in the conversation or an explicitly requested external report artifact, not an unsolicited tracking file in the repository.
+Inspect code, diff, context and existing evidence. Do not execute project code or tests in the reviewed checkout if they can mutate it. Use supplied verification evidence, read-only analysis, or explicitly authorized isolated checks without publication credentials; report checks that remain unverified. Return findings in chat by default. For an explicitly requested standalone report, the delivering coordinator has a fresh read-only subagent challenge the complete report against the reviewed snapshot and evidence. Correct in-scope report defects and repeat with a fresh subagent until the final report passes. If independent review is unavailable, return findings in chat and identify the pending artifact. A delegated reviewer returns its findings directly to its coordinator.
 
 ## Uncertainty
 
@@ -58,7 +58,8 @@ Review every change in the established scope, including all branch/PR commits wh
 
 #### Pass A — Behavioral Regression & Compatibility
 
-- Did any branch logic, default value, feature flag, or input/output contract change?
+- Did any branch logic, default value, feature flag, or input/output contract change? Derive materially different cases from the requirements and supported modes, including conditional paths beyond the reported example. Trace each affected case from entry to the condition that decides its outcome, including unchanged callers or instructions that still apply.
+- Where a simpler condition could pass the reported example, try a case where it would give the wrong result. Compare the expected outcome with what the actual condition permits.
 - Are API parameters, defaults, and legacy-data handling backward-compatible?
 - Does naming/return-value semantics match the existing codebase? Flag "interface says X, implementation does Y" drift.
 
@@ -125,7 +126,7 @@ Load [output-template.md](references/output-template.md) for severity and eviden
 
 For each modified region actively try to refute correctness with a realistic failure scenario. In later independent rounds re-read the full accumulated change, including committed, staged, unstaged and in-scope new files against the frozen baseline. Inspect staging layers when they differ. Do not narrow coverage to the most recent fix. Treat any supplied rationale as a claim, not a verdict.
 
-Return the reviewed snapshot/content identity, baseline, covered paths and staging state, findings, and any coverage or verification gaps. A partial review or unavailable prerequisite cannot be reported as a clean complete review. If no actionable findings remain, state that explicitly with checked scope and residual limits; this is evidence for the parent, not permission to commit or a claim that the parent fixed anything.
+Return the reviewed snapshot/content identity, baseline, covered paths and staging state, findings, and any coverage or verification gaps. For material behavior changes, summarize the distinguishing cases, the conditions inspected and their outcomes, including any still unverified. A partial review or unavailable prerequisite cannot be reported as a clean complete review. If no actionable findings remain, state that explicitly with checked scope and residual limits; this is evidence for the parent, not permission to commit or a claim that the parent fixed anything.
 
 ### 4. Report Self-Check
 

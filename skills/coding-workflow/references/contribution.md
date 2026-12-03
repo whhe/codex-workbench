@@ -23,6 +23,8 @@ A request to implement a solution remains in the implementation phase even if a 
 
 For mixed requests, classify each operation. A necessary metadata update resulting from handled feedback stays in the review path; a separate content-edit request uses the drafting confirmation gate. A scope ledger records authorization and never creates it.
 
+Apply precommit-review.md’s authored text review to contribution drafts and outgoing replies or title/body edits, including review-derived updates. Cover the exact outgoing text, including reply markers, and recheck any changed payload or supporting context before sending.
+
 ## Publication Order for Review Feedback
 
 1. Use engineering.md for code fixes and the applicable specialist for other file changes within this workflow. File changes of any type must pass precommit-review.md's single mandatory independent subagent review/fix loop before any local commit containing them. Unavailable delegation or unresolved required checks block the commit. Apply git-operations.md for attributable local commits.

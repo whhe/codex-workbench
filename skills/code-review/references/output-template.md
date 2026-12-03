@@ -1,6 +1,6 @@
 # Review Output Template
 
-Output the review directly in the conversation. Export a report file only when explicitly requested, to an external artifact location; do not create tracking files in the reviewed repository. Preserve prior reports unless replacement is authorized.
+Output the review directly in the conversation. For a requested report file, apply the entrypoint’s standalone report review before delivery to the authorized external location; do not create tracking files in the reviewed repository. Preserve prior reports unless replacement is authorized.
 
 ## Severity Levels
 

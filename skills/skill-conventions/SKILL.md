@@ -16,6 +16,8 @@ Apply these conventions to the complete skill package.
 - [ ] Write a discriminating description, essential constraints and conditional reference pointers.
 - [ ] Verify package validity, referenced resources, realistic task behavior and any changed executable helpers.
 
+When creating or editing a package, use the executing workflow’s independent plan and change reviews if active. When coordinating directly, have a fresh read-only subagent challenge the plan before editing and a different fresh subagent challenge the complete candidate against the request before delivery. Fix valid in-scope findings and repeat the affected review with a fresh subagent until it passes. Missing independent coverage blocks completion. A read-only package reviewer returns findings to its caller.
+
 ## Frontmatter
 
 For new repository skills, default to two keys: `name` and `description`, with quoted string values (no block scalars `>-`, `|`, `|+`). The examples below describe this repository default, not the complete supported skill format.

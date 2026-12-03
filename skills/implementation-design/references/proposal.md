@@ -32,7 +32,7 @@ Ask for:
 6. Sequencing, validation outcomes and rollout/recovery measures proportional to actual risk.
 7. Missing owner decisions or evidence that could change the recommendation.
 
-A failed worker is missing exploration, not evidence that its alternative is inferior. Retry only within the coordinator's established work-item attempt limit and phase deadline; otherwise report incomplete comparison. Do not claim a completed multi-proposal process if fewer than two independent proposals returned; useful drafts can still be reviewed within the established review budget, with the requested exploration gap retained in the overall coverage.
+Recover any missing required direction under the entrypoint’s worker rules, including a third direction selected for a material fork. Compare the proposals before selecting a draft. If recovery is blocked, useful draft review can continue with the comparison gap recorded in overall coverage.
 
 ## Necessity and change location
 

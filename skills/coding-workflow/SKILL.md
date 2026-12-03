@@ -19,7 +19,7 @@ IRON LAW: Execute only the authorized task path, resolve material uncertainty be
 - [ ] Review every file change through precommit-review.md until all valid in-scope issues are closed and required checks pass, before completion or commit.
 - [ ] Read back consequential effects and [report the outcome](#records-and-reporting).
 
-Both independent gates apply to every type of authored file change, including documentation, skills, configuration and assets. Tasks with no file changes, including read-only work and issue/PR/MR content updates, skip the gates. Use planning.md and precommit-review.md as the single sources of the review procedures.
+Both independent gates apply to every type of authored file change, including documentation, skills, configuration and assets. Tasks without file changes skip these file gates. For authored commit or contribution text, apply the authored text review in precommit-review.md before delivery or publication. Use planning.md and precommit-review.md as the single sources of the review procedures.
 
 ## Shared Execution Discipline
 
@@ -105,7 +105,7 @@ All module paths below are relative to this skill. Load the complete selected mo
 | [engineering.md](references/engineering.md) | Implementing/debugging code or evaluating required behavior checks |
 | [implementation-conventions.md](references/implementation-conventions.md) | Before editing source, scripts or tests |
 | [planning.md](references/planning.md) | Before authoring file changes of any type, including Markdown-only edits |
-| [precommit-review.md](references/precommit-review.md) | File changes are ready for completion or commit |
+| [precommit-review.md](references/precommit-review.md) | File changes are ready for completion or commit, or authored commit/contribution text is ready for delivery, confirmation or publication |
 | [git-operations.md](references/git-operations.md) | Before source edits in an existing Git checkout: branch/sync preflight; also for branch, commit, push, stash, rebase or other Git operations |
 | [contribution.md](references/contribution.md) | Issue/PR/MR drafting, metadata changes or review-feedback tasks |
 | [drafting.md](references/drafting.md) | Creating an issue/PR/MR or independently editing its content |

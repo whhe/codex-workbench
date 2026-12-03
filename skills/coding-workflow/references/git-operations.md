@@ -36,6 +36,8 @@ Inspect the entire index and stage only task-attributable changes. Preserve unre
 
 ## Commit message content
 
+Apply precommit-review.md’s authored text review to the exact message before presenting it for confirmation or committing. It can share the review of the intended file payload.
+
 - **Language**: Unless explicitly instructed otherwise, write all natural-language prose in commit messages in **English**, including subjects, bodies, and footers. Preserve exact repository identifiers, proper names, and quoted user-facing strings when needed; write surrounding prose in English. The conversation's language alone is not an instruction to change message language.
 - **Change descriptions only**: Include only what changed, why it changed, and the resulting behavior, compatibility impact, or migration requirements. Relevant issue references may accompany the change description.
 - **Exclude process and unrelated metadata**: Never include self-review or self-test procedures/results, check commands or logs, agent conversation history, plans, approval exchanges, agent attribution, or completion claims such as "all tests passed" or "reviewed by agent". Describing added or changed test code is allowed; narrating its execution is not.

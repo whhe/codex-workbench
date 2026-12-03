@@ -16,7 +16,7 @@ Follow narrower user restrictions. Do not infer handling authority from a report
 
 A provider read interface is sufficient for collection. Verify write capabilities only for the authorized handling path; no named CLI is mandatory when another suitable interface supplies the required capability. Complete pagination and exact provider identities remain mandatory.
 
-Contribution.md owns the authority matrix and publication order. The publication path applies planning.md and precommit-review.md to file changes of any type, including local-only work. Replies, metadata updates and thread transitions alone use the existing publication checks. Command comments still require an explicit user request to publish them. Remote review-result waiting defaults to false; an active run does not authorize waiting or another trigger.
+Contribution.md owns the authority matrix and publication order. The publication path applies planning.md and precommit-review.md to file changes of any type, including local-only work. For outgoing text, apply contribution.md’s authored text review before publication. State-only transitions use the existing publication checks. Command comments still require an explicit user request to publish them. Remote review-result waiting defaults to false; an active run does not authorize waiting or another trigger.
 
 ## Phase References
 

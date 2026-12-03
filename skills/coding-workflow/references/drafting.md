@@ -44,7 +44,7 @@ Apply the rules file matching the task type: load [issue-rules.md](issue-rules.m
 
 ### 4. Confirmation Gate ⛔ BLOCKING
 
-Present the full draft to the user:
+Apply the authored text review in contribution.md before presenting the full draft. For a draft-only request, return the reviewed draft and finish. When publication is requested, present:
 
 - Final **title** and **body** (exact markdown)
 - **Target**: provider host and project path; issue/PR/MR number if updating; for new PRs/MRs: `head → base`
