@@ -27,7 +27,7 @@ Do not seed the first pass with suspected findings, prior verdicts, other review
 
 ### Perspective questions
 
-- **Architecture and simplicity:** Does the approach meet the objective? Is a materially simpler option dismissed without evidence? What complexity escapes through interfaces? Do dependencies conflict with existing decisions?
+- **Architecture and simplicity:** Which edits can be omitted while meeting the brief within the developer’s remit? Compare the proposed end state with adjacent and related code or content. Could extending an existing implementation avoid overlap or conflicting behavior? Is a smaller sufficient alternative dismissed without evidence? What complexity escapes through interfaces? Do dependencies conflict with existing decisions?
 - **Correctness and integration:** What happens at each state transition, failure, retry or concurrent operation? Which adjacent callers or contracts break? Which assumptions about external behavior have actually been checked?
 - **Delivery and verification:** Can the sequence deliver independently verifiable outcomes? What result would falsify each critical claim? What happens during partial rollout, incompatible versions, failed migration or recovery? Are operational controls proportional to actual exposure?
 - **Security and data, conditional:** Can an actor cross an authorization or tenant boundary? What untrusted input reaches a sensitive operation? Can data be lost, exposed, duplicated or silently corrupted? Do access, retention, migration and recovery preserve required invariants?

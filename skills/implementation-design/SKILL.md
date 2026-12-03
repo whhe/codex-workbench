@@ -42,11 +42,13 @@ Keep the source proposal read-only in review-existing mode unless revision is au
 
 Inspect relevant requirements, repository instructions, affected interfaces and existing decisions. Build a shared brief containing:
 
-- Objective, observable success criteria, scope and exclusions.
+- Objective, observable success criteria, the developer’s assigned responsibilities, authorized scope and exclusions.
 - For cross-project work, known ownership, coordination, release and regression-validation constraints and their sources; unresolved decision-changing costs remain questions.
 - Constraints and evidence locators; distinguish facts, assumptions and predictions.
 - Material owner decisions, unknown facts and the decisions depending on them.
 - Available source material, permitted actions and artifact destination if any.
+
+If an out-of-scope change would directly or indirectly affect the intended outcome or acceptance, explain the impact and ask the user whether to include it before proceeding with dependent design choices.
 
 At any stage, investigate material gaps using authorized sources and tools. When only the user can supply a needed fact or make a decision, use `grilling` from the available catalog with clarification.md. Give it the brief, evidence and affected decisions. Ask the questions whose prerequisites are settled, continue independent work, and resume dependent work once the answers are clear. If Grilling is unavailable, disclose the limitation and ask directly. Reviewers bring questions to the coordinator. Resolve technical disputes through evidence and independent cross-examination.
 

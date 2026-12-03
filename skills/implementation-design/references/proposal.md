@@ -25,7 +25,7 @@ Supply a self-contained prompt containing:
 Ask for:
 
 1. Proposed approach, affected responsibilities and interfaces.
-2. Evidence-backed fit to requirements and existing patterns.
+2. Evidence-backed fit to requirements and existing patterns, including what can be reused or revised and why any separate addition is necessary.
 3. Preconditions and assumptions, distinguishing inspected facts from unverified claims.
 4. State/data flow, important failures and integration consequences where relevant.
 5. Main tradeoffs, costs, rejected paths and a simpler viable alternative if one exists.
@@ -36,7 +36,7 @@ Recover any missing required direction under the entrypoint’s worker rules, in
 
 ## Necessity and change location
 
-For every proposed change, identify the acceptance condition or evidenced current problem it serves, its durable benefit, and what fails or becomes materially worse if omitted. Weigh that benefit against implementation, maintenance and delivery costs. Remove additions with insufficient benefit; completeness, symmetry, speculative reuse or future-proofing alone do not justify them. Keep required correctness, compatibility and validation even when they cost more.
+For every proposed change, identify the acceptance condition or evidenced current problem it serves, its durable benefit, and what fails or becomes materially worse if omitted. Weigh that benefit against implementation, maintenance and delivery costs. Remove additions with insufficient benefit; completeness, symmetry, speculative reuse or future-proofing alone do not justify them. Among designs meeting the same correctness, compatibility, maintainability and validation requirements, prefer the smaller change. Use expected lines added and removed as a guide when comparing Git changes.
 
 For cross-project alternatives, compare technically viable change locations using evidenced ownership, coordination, release and regression-validation costs. When the same requirements can be met in more flexible projects, prefer concentrating changes there and avoiding or minimizing edits to costly shared projects. Explain why each remaining shared-project change cannot reasonably be avoided. Infer relevant preferences from established constraints, but never infer release costs from project size or contributor count alone. Ask through the entrypoint's Grilling path when missing costs or owner priorities could change the recommendation. Keep the rationale proportional: a few sentences may suffice; no mandatory scoring system is needed.
 
